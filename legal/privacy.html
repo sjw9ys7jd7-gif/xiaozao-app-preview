@@ -1,38 +1,44 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="zh-CN">
 <head>
   <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>小灶隐私政策 · Xiaozao Privacy</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>小灶 · 隐私政策 / Privacy Policy</title>
   <style>
-    body { margin: 0; background: #F5F5F7; color: #1D1D1F; font: 16px/1.6 -apple-system, BlinkMacSystemFont, "PingFang SC", "Noto Sans SC", sans-serif; }
-    main { max-width: 680px; margin: 0 auto; padding: 24px 16px 48px; }
-    h1 { font-size: 28px; }
-    h2 { font-size: 18px; color: #2B1C10; }
-    a { color: #C2412D; }
-  </style>
+  body { font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Helvetica Neue", sans-serif; background: #FFF8E6; color: #2B1C10; max-width: 720px; margin: 0 auto; padding: 32px 20px 64px; line-height: 1.75; }
+  h1 { font-size: 26px; margin-bottom: 6px; }
+  h2 { font-size: 18px; margin-top: 26px; }
+  .meta { color: #6E5845; font-size: 13px; margin-bottom: 24px; }
+  .card { background: #FFFFFF; border-radius: 18px; padding: 22px 24px; box-shadow: 0 4px 18px rgba(43,28,16,0.06); }
+  a { color: #B84A24; font-weight: 700; }
+  nav { margin-top: 24px; display: flex; gap: 16px; flex-wrap: wrap; font-size: 14px; }
+</style>
 </head>
 <body>
-<main>
-  <h1>小灶隐私政策</h1>
-  <p>最后更新：2026年12月9日。</p>
-  <h2>我们保存什么</h2>
-  <p>你注册时留下的邮箱。密码由 Supabase 保管，小灶看不到密码原文。</p>
-  <p>你自己选的忌口和过敏，包括不吃的肉、过敏原，以及你写的「其他」。</p>
-  <p>你的一周菜单，以及一次买齐里标成「家里已有」的食材。</p>
-  <h2>我们不收集什么</h2>
-  <p>不要定位、通讯录、麦克风、相机、相册、付款。这个版本没有内购，也没有广告。不登录也能看菜谱，那种浏览不会写进你的账号。</p>
-  <h2>用来做什么</h2>
-  <p>用来记住你的忌口，少给你推荐不能吃的菜，并保存你的菜单和买齐清单。不出售这些资料。</p>
-  <h2>放在哪里</h2>
-  <p>资料存在 Supabase，服务器在新加坡。图片如果上传了，也存在同一个项目的 Storage 里。</p>
-  <h2>怎么删掉</h2>
-  <p>登录后打开「我的」，点「删除账号」，再点确认。账号、忌口、一周菜单和一次买齐会一起删掉，不能恢复。</p>
-  <h1>Privacy policy</h1>
-  <p>Xiaozao stores your email, the dietary choices you enter, your weekly menu, and shopping-list items you mark as already at home. Passwords are handled by Supabase; the app does not see the raw password.</p>
-  <p>We do not collect location, contacts, microphone, camera, photos, or payment data. There are no ads and no in-app purchases in this version. Browsing recipes while signed out is not saved to an account.</p>
-  <p>Data is used to filter recipes and to keep your own menu. We do not sell it. It is stored on Supabase in Singapore. Signed-in users can delete the account from 我的. That also deletes the diet, menu, and shopping list.</p>
-  <p><a href="./support.html">帮助与支持 · Support</a></p>
-</main>
+  <div class="card">
+    <h1>小灶 隐私政策（Privacy Policy）</h1>
+    <p class="meta">更新日期：2026 年 12 月 27 日 · 责任主体：小灶团队（Xiaozao Team） · 联系邮箱：<a href="mailto:aizyyx1688@gmail.com">aizyyx1688@gmail.com</a></p>
+    <h2>一、我们收集与使用的信息</h2>
+    <ul>
+      <li><strong>账号信息</strong>：当你选择用邮箱注册登录时，我们保存你的邮箱地址用于身份认证、找回密码与跨设备同步。游客模式无需注册即可使用。</li>
+      <li><strong>做菜偏好与记录</strong>：你的收藏、一周菜单、采购清单、忌口与过敏设置、所在国家与单位偏好、做饭打卡记录；游客模式仅保存在本机，登录后同步至你的云端账号。</li>
+      <li><strong>设备标识与基础使用记录</strong>：应用会在本机生成随机匿名设备标识，用于统计打开应用、浏览菜谱、查看步骤、完成打卡等基础事件及你自愿提交的体验问卷，以改进菜谱与产品体验。</li>
+    </ul>
+    <h2>二、麦克风、相机与相册权限说明</h2>
+    <ul>
+      <li><strong>麦克风与语音识别</strong>：仅在你主动开启做菜页语音翻页时使用，用于识别翻页和计时口令，不录制或上传原始语音到服务器。</li>
+      <li><strong>相机与相册</strong>：仅在你主动拍摄/选取做饭打卡照片或保存带印章的成品照片时使用，打卡照片会在本机压缩后保存。</li>
+    </ul>
+    <h2>三、数据存储与安全</h2>
+    <p>小灶不投放第三方广告，不出售你的个人信息。云端数据托管于新加坡区域 Supabase 数据库并启用行级安全隔离（RLS），仅你本人可访问自己的个人记录。</p>
+    <h2>四、删除账号与数据</h2>
+    <p>你可随时在应用内「我的 → 隐私政策」一键永久删除账号，或通过<a href="../delete-account">在线删除账号页面（/delete-account）</a>登录并立即永久删除你的账号、云端收藏、菜单、采购清单、忌口、打卡记录及与账号关联的问卷记录。</p>
+    <nav>
+      <a href="./terms.html">用户协议</a>
+      <a href="./support.html">帮助与支持</a>
+      <a href="./delete-account.html">删除账号说明</a>
+      <a href="../delete-account">前往在线删号</a>
+    </nav>
+  </div>
 </body>
 </html>
